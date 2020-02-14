@@ -1,4 +1,4 @@
-[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+# [Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 
 [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
